@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  height: 100%;
+}
+
+html,
+body {
+  width: 100vw;
+  height: 100vh;
+}
+
+.app {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  background: #d8d3d3;
+}
+
+.app-title {
+  align-self: flex-start;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 100%;
+}
+
+.app-logIn {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  text-transform: capitalize;
+  color: #98a2b3;
+}
